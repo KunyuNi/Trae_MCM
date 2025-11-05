@@ -1,0 +1,3 @@
+dataset,auroc,auprc,avg_coverage,worst_group_fpr,drift_events,note
+wbc,0.9793156281920328,0.8742235008711567,0.9675616752725188,0.0714285714285714,0,"Average coverage below threshold, using global threshold. Worst group FPR above threshold, using global threshold. "
+wbc,0.9793156281920328,0.8742235008711567,0.9675616752725187,0.07142857142857142,0,"Coverage below threshold for some groups, using global threshold. Worst group FPR (0.0714) above threshold (0.0400), using global threshold. "
