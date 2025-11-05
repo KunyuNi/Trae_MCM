@@ -51,7 +51,7 @@ class MatDataset(Dataset):
         path = os.path.join(data_dir, dataset_name + '.mat')
         data = io.loadmat(path)
         samples = data['X']
-        labels = ((data['y']).astype(np.int)).reshape(-1)
+        labels = ((data['y']).astype(int)).reshape(-1)
 
         inliers = samples[labels == 0]
         outliers = samples[labels == 1]
